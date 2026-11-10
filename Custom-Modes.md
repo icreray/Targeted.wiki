@@ -39,5 +39,19 @@ For example, `my_cool_mode.json` defines the mode `namespace:my_cool_mode`.
     └── sprites     # Identifier[]: List of sprites used by this animation, selected according to the controlling track's progress
 ```
 
+## 📜 Rule
+
+A rule defines the conditions under which a particular crosshair mode should be activated.
+
+Rules are defined as JSON files located in <pack_name>/assets/<namespace>/crosshair/rule/. The filename (without the .json extension) serves as the rule's identifier.
+
+```shell
+<The root tag>
+├── priority      # Int: Priority of this rule. Higher values take precedence over lower ones
+├── trigger       # Trigger: Defines when this rule is evaluated
+├── conditions    # Condition[]: List of conditions that must all be satisfied for the rule to match
+└── mode          # Identifier: ID of the crosshair mode to activate when this rule matches
+```
+
 > [!NOTE]
 > This page is a work in progress.
