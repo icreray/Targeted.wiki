@@ -43,8 +43,6 @@ For example, `my_cool_mode.json` defines the mode `namespace:my_cool_mode`.
 
 A rule defines the conditions under which a particular crosshair mode should be activated.
 
-Rules are defined as JSON files located in <pack_name>/assets/<namespace>/crosshair/rule/. The filename (without the .json extension) serves as the rule's identifier.
-
 ```shell
 <The root tag>
 ├── priority      # Int: Priority of this rule. Higher values take precedence over lower ones
