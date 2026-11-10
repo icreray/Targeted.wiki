@@ -1,10 +1,10 @@
 # Welcome to Targeted Wiki!
 
 **Targeted** is a client-side **Fabric** mod that adds animated crosshair modes to Minecraft.
-You can create your own crosshair modes or override existing modes through **Resourse Packs**.
+You can create your own crosshair modes or override existing ones using **Resource Packs**.
 
 > [!NOTE]
-> This wiki is work in progress.
+> This wiki is a work in progress.
 
 
 ## 🛠️ Built-in modes
@@ -16,8 +16,8 @@ You can create your own crosshair modes or override existing modes through **Res
 
 ## ⚙️ Custom modes
 
-Custom modes are defined through **Resource Packs**. If you don't know what *Resource Pack* is
-you can read about them at the [Official Minecraft Wiki](https://minecraft.wiki/w/Resource_pack).
+Custom modes are defined through **Resource Packs**. If you don't know what a **Resource Pack** is,
+you can read about it on the [Official Minecraft Wiki](https://minecraft.wiki/w/Resource_pack).
 
 
 
