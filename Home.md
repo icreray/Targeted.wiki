@@ -16,8 +16,13 @@ You can create your own crosshair modes or override existing ones using **Resour
 
 ## ⚙️ Custom modes
 
-Custom modes are defined through **Resource Packs**. If you don't know what a **Resource Pack** is,
-you can read about it on the [Official Minecraft Wiki](https://minecraft.wiki/w/Resource_pack).
+Targeted extends vanilla [Resource Packs](https://minecraft.wiki/w/Resource_pack)
+with support for custom animated crosshairs.
 
-Visit [Creating Custom Modes](Custom-Modes#creating-custom-modes) page
-to learn how to create your own crosshair modes.
+Start with [Creating Custom Modes](Custom-Modes) to learn how to define
+crosshair modes and customize their appearance.
+
+For more details, see:
+
+- [Tracks & Track Controllers](Track) — control animation progress.
+- [Rules, Triggers & Conditions](Rule) — control when modes are displayed.
