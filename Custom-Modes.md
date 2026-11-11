@@ -72,6 +72,3 @@ A rule defines the conditions under which a particular crosshair mode should be 
 ├── conditions    # Condition[]: List of conditions that must all be satisfied for the rule to match
 └── mode          # Identifier: ID of the crosshair mode to activate when this rule matches
 ```
-
-> [!NOTE]
-> This page is a work in progress.
