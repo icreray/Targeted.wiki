@@ -19,5 +19,5 @@ You can create your own crosshair modes or override existing ones using **Resour
 Custom modes are defined through **Resource Packs**. If you don't know what a **Resource Pack** is,
 you can read about it on the [Official Minecraft Wiki](https://minecraft.wiki/w/Resource_pack).
 
-
-
+Visit (Creating Custom Modes)[https://github.com/icreray/Targeted/wiki/Custom-Modes#creating-custom-modes] page
+to learn how to create your own crosshair modes.
