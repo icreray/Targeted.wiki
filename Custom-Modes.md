@@ -35,7 +35,7 @@ name/
 │       ├── crosshair/
 │       │   ├── mode/                        # JSON files defining crosshair modes
 │       │   └── rule/                        # JSON files defining rules
-│       ├── textures/gui/sprites/crosshair/  # Textures that can be referenced in `mode.animations.sprites`
+│       ├── textures/gui/sprites/crosshair/  # Crosshair sprites, that can be referenced in animations
 │       └── <...>                            # Other resource pack files
 └── <...>                                    # Other Resource pack files   
 ```
@@ -44,7 +44,8 @@ name/
 ## 🎯 Mode
 
 Modes are defined as JSON files located in `<pack_name>/assets/<namespace>/crosshair/mode/`.
-The filename (without the .json extension) serves as the mode identifier.
+The filename (without the .json extension) serves as the mode identifier that can be used
+in rules.
 
 For example, `my_cool_mode.json` defines the mode `namespace:my_cool_mode`.
 
@@ -55,7 +56,7 @@ For example, `my_cool_mode.json` defines the mode `namespace:my_cool_mode`.
 │   ├── duration    # Int: Track duration in ticks
 │   └── controller  # Controller: Defines how the track's progress is controlled
 └── animations      # Animation[]: List of animation definitions (JSON objects)
-    ├── track_id    # String: ID of the track controlling this animation
+    ├── track_id    # String: ID of on of the tracks defined above
     ├── limited_by? # String: ID of another track that limits this animation's progress
     └── sprites     # Identifier[]: List of sprites used by this animation, selected according to the controlling track's progress
 ```
