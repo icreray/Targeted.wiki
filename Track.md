@@ -1,16 +1,15 @@
-# Tracks, Track Controllers
+# Tracks & Track Controllers
 
-A **Track Controller** determines the target progress of a [track](#%EF%B8%8F-tracks). It updates the track
-based on the current targeting context, allowing animations to respond to changes in the game.
+A **Track** provides normalized progress for an animation.
 
-Each track must have a controller, specified by the `controller` field in its definition.
+A **Track Controller** determines the track's target progress, while the track
+itself transitions towards that target. The track's `duration` specifies the
+number of ticks required to transition from progress `0` to `1`.
+
+Tracks are defined in the `tracks` array of a [Mode](Custom-Modes#mode).
 
 
 ## 🎞️ Tracks
-
-A **Track** controls the progress of an animation over time. It has a duration and a controller that determines its target progress.
-
-Tracks are defined in the `tracks` array of a [Mode](Custom-Modes#mode).
 
 Each track contains the following fields:
 
@@ -105,3 +104,7 @@ The property value is converted into normalized progress based on its position a
 In this example, the track's progress is determined by the `axis` property of the targeted oak log.
 
 The controller only updates the track when the targeted block matches the configured block.
+
+
+See [Creating Custom Modes](Custom-Modes) for the overall mode structure
+and [Rules, Triggers & Conditions](Rule) for activating modes.
