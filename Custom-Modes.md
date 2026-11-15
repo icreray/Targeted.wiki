@@ -51,10 +51,10 @@ For example, `my_cool_mode.json` defines the mode `namespace:my_cool_mode`.
 
 A mode consists of two arrays:
 
-| Field | Description |
-|---|---|
-| `tracks` | List of [track definitions](Track#tracks). |
-| `animations` | List of animations that display sprites according to track progress. |
+| Field | Type | Description |
+|---|---|---|
+| `tracks` | `Track[]` | List of [track definitions](Track#tracks). |
+| `animations` | `Animation[]` | List of [animations](#animations) that display sprites according to track progress. |
 
 
 ### Mode structure
@@ -88,11 +88,11 @@ determines which sprite is displayed.
 
 Animations are defined in the `animations` array of a mode.
 
-| Field | Description |
-|---|---|
-| `track_id` | ID of the track controlling this animation. |
-| `limited_by` | Optional ID of another track that limits the animation's progress. |
-| `sprites` | List of sprite identifiers displayed by the animation. |
+| Field | Type | Description |
+|---|---|---|
+| `track_id` | `String` | ID of the [track](Track) controlling this animation. |
+| `limited_by` | `String?` | Optional ID of another track that limits the animation's progress. |
+| `sprites` | `Identifier[]` | List of sprite identifiers displayed by the animation. |
 
 
 ## 📜 Rules
