@@ -16,7 +16,7 @@ Each track contains the following fields:
 | Field | Type | Description |
 |---|---|---|
 | `id` | `String` | The unique identifier of the track within the mode. |
-| `duration` | `Int` | The number of ticks required for the track to transition from `0` to `1`. |
+| `duration` | `Float` | The number of ticks required for the track to transition from `0` to `1`. |
 | `controller` | `TrackController` | The controller responsible for determining the track's target progress. |
 
 An animation references a track using its `track_id` field. The animation uses the track's progress to determine which sprite to display.
