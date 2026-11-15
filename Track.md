@@ -113,8 +113,8 @@ It is useful when you want a crosshair animation to wait before starting or stop
 
 | Field | Type | Description |
 |---|---|---|
-| `enable` | `Int?` | Delay before enabling the wrapped controller, in ticks. Defaulted to zero |
-| `disable` | `Int?` | Delay before disabling the wrapped controller, in ticks. Defaulted to zero |
+| `enable` | `Int?` | Delay before enabling the wrapped controller, in ticks. Defaults to `0` |
+| `disable` | `Int?` | Delay before disabling the wrapped controller, in ticks. Defaults to `0` |
 | `controller` | `TrackController` | The controller to wrap. |
 
 Both `enable` and `disable` accept values from `0` to `1000`.
