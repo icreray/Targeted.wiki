@@ -22,6 +22,8 @@ with support for custom animated crosshairs.
 Start with [Creating Custom Modes](Custom-Modes) to learn how to define
 crosshair modes and customize their appearance.
 
+---
+
 For more details, see:
 
 - [Tracks & Track Controllers](Track) — control animation progress.
