@@ -53,7 +53,7 @@ Targeted includes the following built-in simple controllers:
 | [`targeted:transition_progress`](#targetedtransition_progress) | Controls the track's progress when the mode is enabled or disabled. |
 | [`targeted:health_percent`](#targetedhealth_percent) | Sets the track's progress according to the targeted living entity's health percentage. |
 
-#### `targeted:transition_progress`
+### `targeted:transition_progress`
 
 This controller animates a track when its mode becomes active or inactive.
 
@@ -62,7 +62,7 @@ This controller animates a track when its mode becomes active or inactive.
 
 This is useful for animations that should play when a crosshair mode appears or disappears.
 
-#### `targeted:health_percent`
+### `targeted:health_percent`
 
 This controller sets the track's target progress to the targeted living entity's health percentage.
 
@@ -74,16 +74,16 @@ This is useful for health indicators and other animations that represent an enti
 
 Unlike simple controllers, typed controllers require an object containing a `type` field and any additional configuration fields.
 
-#### `targeted:block_property`
+### `targeted:block_property`
 
 This controller sets the track's progress according to the value of a block state property.
 
 It requires two fields:
 
-| Field | Description |
-|---|---|
-| `block` | The identifier of the block to check. |
-| `property` | The name of the block state property to read. |
+| Field | Type | Description |
+|---|---|---|
+| `block` | [`Block`](https://minecraft.wiki/w/Block#List_of_blocks) | The identifier of the block to check. |
+| `property` | [`Property`](https://minecraft.wiki/w/Block_states#List_of_block_states) | The name of the block state property to read. |
 
 The property value is converted into normalized progress based on its position among the property's possible values.
 
@@ -105,6 +105,40 @@ In this example, the track's progress is determined by the `axis` property of th
 
 The controller only updates the track when the targeted block matches the configured block.
 
+### `targeted:delayed`
 
+This controller wraps another **Track Controller**, delaying its enable and disable operations by a configurable number of ticks.
+
+It is useful when you want a crosshair animation to wait before starting or stopping.
+
+| Field | Type | Description |
+|---|---|---|
+| `enable` | `Int?` | Delay before enabling the wrapped controller, in ticks. Defaulted to zero |
+| `disable` | `Int?` | Delay before disabling the wrapped controller, in ticks. Defaulted to zero |
+| `controller` | `TrackController` | The controller to wrap. |
+
+Both `enable` and `disable` accept values from `0` to `1000`.
+
+**Example:**
+
+```json
+{
+  "id": "transition",
+  "duration": 3,
+  "controller": {
+    "type": "targeted:delayed",
+    "enable": 10,
+    "disable": 5,
+    "controller": "targeted:transition_progress"
+  }
+}
+```
+
+In this example:
+
+- The track waits **10 ticks** before enabling its transition controller.
+- When disabled, it waits **5 ticks** before disabling the wrapped controller.
+- The wrapped `transition_progress` controller continues updating the track during these delays.
+---
 See [Creating Custom Modes](Custom-Modes) for the overall mode structure
 and [Rules, Triggers & Conditions](Rule) for activating modes.
