@@ -113,8 +113,8 @@ It is useful when you want a crosshair animation to wait before starting or stop
 
 | Field | Type | Description |
 |---|---|---|
-| `enable` | `Int?` | Delay before enabling the wrapped controller, in ticks. Defaults to `0` |
-| `disable` | `Int?` | Delay before disabling the wrapped controller, in ticks. Defaults to `0` |
+| `enable` | `Int?` | Delay before enabling the wrapped controller, in ticks. Defaults to `0`. |
+| `disable` | `Int?` | Delay before disabling the wrapped controller, in ticks. Defaults to `0`. |
 | `controller` | `TrackController` | The controller to wrap. |
 
 Both `enable` and `disable` accept values from `0` to `1000`.
@@ -138,7 +138,7 @@ In this example:
 
 - The track waits **10 ticks** before enabling its transition controller.
 - When disabled, it waits **5 ticks** before disabling the wrapped controller.
-- The wrapped `transition_progress` controller continues updating the track during these delays.
+- The wrapped [`transition_progress`](#targetedtransition_progress) controller continues updating the track during these delays.
 ---
 See [Creating Custom Modes](Custom-Modes) for the overall mode structure
 and [Rules, Triggers & Conditions](Rule) for activating modes.
