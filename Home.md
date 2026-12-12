@@ -11,8 +11,13 @@ You can create your own crosshair modes or override existing ones using **Resour
 
 - Health indicator when targeting living entities.
 - Circle crosshair when targeting other entities.
-- Waxed block indicator when targeting... well, waxed blocks.
 - Redstone level indicator when targeting redstone wire.
+- Composter level indicator when targeting composter.
+- Special block indicator, when targeting following blocks:
+    - Waxed blocks
+    - Suspicious sand and suspicious gravel
+    - Jukeboxes containing a music disc
+    - Twisting vines, weeping vines, and kelp at maximum age
 
 
 ## ⚙️ Custom modes
