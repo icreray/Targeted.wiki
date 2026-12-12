@@ -62,6 +62,9 @@ A rule can contain multiple conditions. All conditions must be satisfied for the
 |---|---|
 | `targeted:is_living_entity` | The targeted entity is a living entity. |
 | `targeted:is_waxed_block` | The targeted block is waxed. |
+| `targeted:any` | Any of the nested conditions are satisfied. |
+| `targeted:not` | Nested condition is not satisfied. |
+| `targeted:all` | All of the nested conditions are satisfied. |
 
 ## 👉 Examples
 
@@ -99,6 +102,67 @@ A rule can contain multiple conditions. All conditions must be satisfied for the
   "trigger": "targeted:target_entity",
   "conditions": [],
   "mode": "targeted:circle"
+}
+```
+
+### Shows an expanded crosshair when targeting one of the special blocks
+
+```json
+{
+  "priority": 100,
+  "trigger": "targeted:target_block",
+  "conditions": [
+    {
+      "type": "targeted:any",
+      "conditions": [
+        {
+          "type": "targeted:block_state",
+          "block": "minecraft:suspicious_sand"
+        },
+        {
+          "type": "targeted:block_state",
+          "block": "minecraft:suspicious_gravel"
+        },
+        {
+          "type": "targeted:block_state",
+          "block": "minecraft:cave_vines",
+          "properties": {
+            "age": "25"
+          }
+        },
+        {
+          "type": "targeted:block_state",
+          "block": "minecraft:twisting_vines",
+          "properties": {
+            "age": "25"
+          }
+        },
+        {
+          "type": "targeted:block_state",
+          "block": "minecraft:weeping_vines",
+          "properties": {
+            "age": "25"
+          }
+        },
+        {
+          "type": "targeted:block_state",
+          "block": "minecraft:kelp",
+          "properties": {
+            "age": "25"
+          }
+        },
+        {
+          "type": "targeted:block_state",
+          "block": "minecraft:jukebox",
+          "properties": {
+            "has_record": "true"
+          }
+        },
+        "targeted:is_waxed_block"
+      ]
+    }
+  ],
+  "mode": "targeted:expanded"
 }
 ```
 
